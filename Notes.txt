@@ -1,0 +1,7 @@
+// Important Notes for hardhat testing
+// Installing
+npm install --save-dev hardhat
+
+// Package
+@nomicfoundation/hardhat-toolbox
+
